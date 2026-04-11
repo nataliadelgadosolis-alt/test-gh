@@ -11,3 +11,8 @@ git init
 git status
 gist add --all
 git commit -m "comentario"
+
+```
+Soy estudiante de noveno semestre de Ingeniería de Sistemas con gran interés en el diseño, desarrollo e implementación de soluciones tecnológicas que generen valor real.
+A lo largo de mi carrera he desarrollado proyectos académicos que me han permitido fortalecer habilidades en programación, bases de datos, análisis de requerimientos y trabajo en equipo bajo metodologías ágiles. Me caracterizo por mi capacidad de aprendizaje rápido, atención al detalle y compromiso con la calidad del código.
+
